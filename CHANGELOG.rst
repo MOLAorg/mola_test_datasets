@@ -2,8 +2,8 @@
 Changelog for package mola_test_datasets
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.7.0 (2026-12-11)
+------------------
 * New loop_closures/ set of LiDAR registration cases, with a README of the case format: 55 from the VBR dataset (CC BY-SA 4.0), 12 from Husky A200 runs (CC BY 3.0) (`#4 <https://github.com/MOLAorg/mola_test_datasets/issues/4>`_), and 37 from KITTI odometry (CC BY-NC-SA 3.0) (`#5 <https://github.com/MOLAorg/mola_test_datasets/issues/5>`_)
 * package.xml: declare the KITTI loop-closure license; drop the pep257 linter
 * Contributors: Jose Luis Blanco-Claraco
